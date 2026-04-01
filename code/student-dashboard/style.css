@@ -1,0 +1,119 @@
+body{
+font-family:Arial;
+margin:0;
+background:#f8f4f9f2;
+}
+
+/* LOGIN */
+
+.login{
+width:300px;
+margin:150px auto;
+padding:20px;
+background:white;
+text-align:center;
+box-shadow:0 0 10px gray;
+}
+
+.login input{
+width:90%;
+padding:8px;
+margin:10px;
+}
+
+.login button{
+padding:10px 20px;
+background:#3498db;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+
+/* DASHBOARD */
+
+.container{
+display:flex;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+width:200px;
+background:#2c3e50;
+color:rgb(255, 255, 255);
+height:100vh;
+padding:20px;
+}
+
+.sidebar ul{
+list-style:none;
+padding:0;
+}
+
+.sidebar li{
+padding:10px;
+cursor:pointer;
+}
+
+.sidebar li:hover{
+background:#1e7bd8;
+}
+
+/* MAIN */
+
+.main{
+flex:1;
+padding:20px;
+}
+
+/* BUTTON */
+
+button{
+background:#3498db;
+color:white;
+border:none;
+padding:8px 15px;
+margin:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#080944;
+}
+
+/* FORM */
+
+#form input{
+padding:8px;
+margin:5px;
+}
+
+/* TABLE */
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+background:rgb(121, 164, 151);
+}
+
+th,td{
+padding:10px;
+border:1px solid #ddd;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.container{
+flex-direction:column;
+}
+
+.sidebar{
+width:100%;
+height:auto;
+}
+
+}
